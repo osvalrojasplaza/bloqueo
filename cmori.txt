@@ -1,0 +1,25 @@
+!
+! Title: Lista de paginas de juegos bloqueadas
+! Description: Bloquea sitios web de juegos.
+! Version: 1
+! 
+!
+! Compiled by Osvaldo
+!
+||poki.com^
+||roblox.com^
+||laby.net^
+||copero.com^
+||stumbleguys.com^
+||playhop.com^
+||minecraft.com^
+||minecraft.net^
+||hamter.com^
+||game.com^
+||friv.com^
+||eaglercraft.com^
+||juegos+.com^
+||xxx^
+||xvideos^
+||porn^
+||xnxx^
